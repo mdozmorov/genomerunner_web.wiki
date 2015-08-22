@@ -1,4 +1,4 @@
-**Welcome**
+**[[Welcome]]**
 
 **[[Database structure]]**
 * [[ENCODE cell types]]
