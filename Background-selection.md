@@ -1,0 +1,1 @@
+Pre-calculated or user-provided
