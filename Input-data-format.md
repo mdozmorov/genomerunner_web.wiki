@@ -13,7 +13,7 @@ Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d1
     rs6479781
     rs10821949
 
-Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1), i.e., tab-separated chromosome, start and end coordinates, and, optionally, name, score and strand columns (see [full example](https://gist.github.com/mdozmorov/5f96c3b425acd1097c5b)). Do not include header or comment lines:
+Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1), i.e., tab-separated chromosome, start and end coordinates, and, optionally, name, score and strand columns (see [full example](https://gist.github.com/mdozmorov/5f96c3b425acd1097c5b)). Ensure end coordinates equal to start coordinates + 1. Do not include header or comment lines:
 
     chr1	173191474	173191475	rs2205960
     chr10	50110014	50110015	rs7068839
