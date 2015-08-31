@@ -1,1 +1,5 @@
-Pre-calculated or user-provided
+GenomeRunner uses a background of genomic regions to estimate associations between SNPs-regulatory features. The background may consist of all currently reported SNPs (useful for the analysis of SNP sets from Genome-Wide Association Studies), or contain a set of all SNPs on a microarray chip (e.g., ImmunoChip, MetaboChip). Think about the background as all SNPs tested in a GWA study, and the SNP sets (FOIs) as subsets of the background significantly associated with a disease/phenotype.
+
+
+
+To create a background set of SNPs, obtain genomic coordinates of all currently reported SNPs found, e.g., in >=1% of samples from the UCSC table browser. For Homo Sapiens they may be obtained by selecting Mammals/Human/hg19/Variation/All SNPs(142)/snp142Common in the appropriate drop-down menus, selecting "BED - browser extensible data" as output format, specifying snp142Common.bed as the file name, and getting output as a gzip compressed file. Place the snp138Common.bed.gz file into the [dir]/custom_data/backgrounds/hg19/ folder.
