@@ -1,4 +1,4 @@
-## Input data
+## Input data (Step 1)
 ### Are there any restrictions on the number of SNPs that can be analyzed?
 You need to have at least 5 SNPs to run GenomeRunner analyses. There is no hard-coded upper limit, but we do not recommend analyzing more than 10,000 SNPs per set.
 ### Do you have a preference for data submission, whether to submit rsIDs or genomic coordinates?
@@ -10,5 +10,17 @@ Check if the data are [formatted correctly](https://github.com/mdozmorov/genomer
 ### Can I analyze genomic variants other than SNPs? E.g, InDels, copy number variations? Promoters of genes?
 Yes. You need to provide genomic coordinates of the regions of interest, ensuring that the end coordinates is large than the start coordinates. You also need to provide genomic coordinates of all regions as a background. Note that presently GenomeRunner does not have an option to specify the % of overlap to count region-regulatory features associations - a region is considered to be associated with a regulatory feature if it overlaps it at least 1bp. This dictates how the p-values are calculated, and will be better modeled in future releases.
 
+## Background (Step 2)
+### Why do I need to pay attention to the background?
+The genome structure is huge and not random. The locations of SNPs are influenced by a variety of factors, from replication time, sequence conservation, CpG context to the presence of DNAse hypersensitive sites. Therefore, to estimate whether the SNPs of interest are enriched in a regulatory feature, we need to estimate the SNPs-regulatory feature associations across the whole spectrum of known SNP locations, which we need to specify in the background. Using whole genome as a background will produce overly optimistic enriched associations.
+
 ## Database
 ### There are so many different categories.. Which ones do you recommend to use?
+- Use ENCODE categories if you work with cancer phenotypes;
+- Use Roadmap categories if you work with normal phenotypes;
+- Only the ENCODE and Cistrome data contain transcription factor binding sites;
+Generally, one would do several runs selecting:
+- 'ENCODE/TFBS_clustered' category - to understand which transcription factor binding sites (non-cell type-specific) are enriched in the SNPs of interest;
+- 'ENCODE/TFBS_cellspecific' category, or subcategories - to focus on cell type-specific transcription factor binding sites;
+- 'ENCODE or Roadmap/chromStates' - to understand general regulatory context enriched in the SNPs of interest. Different [ENCODE](https://github.com/mdozmorov/genomerunner_web/wiki/ENCODE-chromStates)/[Roadmap](https://github.com/mdozmorov/genomerunner_web/wiki/Roadmap-chromStates) subcategories provide slightly different chromatin states obtained using different methods - start with any;
+- 'ENCODE of Roadmap/Histone' - 
