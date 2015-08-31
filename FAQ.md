@@ -14,7 +14,7 @@ Yes. You need to provide genomic coordinates of the regions of interest, ensurin
 ### Why do I need to pay attention to the background?
 The genome structure is huge and not random. The locations of SNPs are influenced by a variety of factors, from replication time, sequence conservation, CpG context to the presence of DNAse hypersensitive sites. Therefore, to estimate whether the SNPs of interest are enriched in a regulatory feature, we need to estimate the SNPs-regulatory feature associations across the whole spectrum of known SNP locations, which we need to specify in the background. Using whole genome as a background will produce overly optimistic enriched associations.
 
-## Database
+## Database (Step 3)
 ### There are so many different categories.. Which ones do you recommend to use?
 - Use ENCODE categories if you work with cancer phenotypes;
 - Use Roadmap categories if you work with normal phenotypes;
