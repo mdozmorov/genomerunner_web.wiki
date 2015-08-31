@@ -18,9 +18,21 @@ The genome structure is huge and not random. The locations of SNPs are influence
 ### There are so many different categories.. Which ones do you recommend to use?
 - Use ENCODE categories if you work with cancer phenotypes;
 - Use Roadmap categories if you work with normal phenotypes;
-- Only the ENCODE and Cistrome data contain transcription factor binding sites;
+- Select proper [ENCODE](https://github.com/mdozmorov/genomerunner_web/wiki/ENCODE-cell-types) or [Roadmap](https://github.com/mdozmorov/genomerunner_web/wiki/Roadmap-cell-types) cell/tissue types, if a focused cell type-specific analysis is needed;
+- Only the ENCODE and Cistrome data contain transcription factor binding sites.
+
 Generally, one would do several runs selecting:
 - 'ENCODE/TFBS_clustered' category - to understand which transcription factor binding sites (non-cell type-specific) are enriched in the SNPs of interest;
 - 'ENCODE/TFBS_cellspecific' category, or subcategories - to focus on cell type-specific transcription factor binding sites;
 - 'ENCODE or Roadmap/chromStates' - to understand general regulatory context enriched in the SNPs of interest. Different [ENCODE](https://github.com/mdozmorov/genomerunner_web/wiki/ENCODE-chromStates)/[Roadmap](https://github.com/mdozmorov/genomerunner_web/wiki/Roadmap-chromStates) subcategories provide slightly different chromatin states obtained using different methods - start with any;
-- 'ENCODE of Roadmap/Histone' - 
+- 'ENCODE of Roadmap/Histone' - for advanced understanding of cell type-specific [histone modification marks](https://github.com/mdozmorov/genomerunner_web/wiki/Histone-marks)
+### Can't I just select all data and start one big run?
+You can, but it will likely clog the server, crash other runs and, if finished, will make the interpretation unwieldy. Therefore, we recommend to run several runs using categories of regulatory features.
+
+## Misc
+### Why did you hide the annotation analysis checkbox in the 'Advanced settings'? IMHO, it's the most useful analysis
+There are tons of other SNP annotation tools, from [RegulomeDB](http://www.regulomedb.org/) to [Annovar](http://annovar.openbioinformatics.org/en/latest/). Therefore, we do not emphasize this analysis, and encourage the users to explore the value of other analyses
+### GenomeRunner is slow!
+Sorry, we don't have the [Titan](https://en.wikipedia.org/wiki/Titan_(supercomputer)) to run GenomeRunner. Please, split your run into smaller parts.
+### There is a bug!
+Please, let know at mikhail dot dozmorov at gmail dot com.
