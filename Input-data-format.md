@@ -1,6 +1,10 @@
-GenomeRunner accepts SNPs data either as a list of rsIDs, or genomic coordinates in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1). 
+GenomeRunner accepts SNPs data either as a list of rsIDs, or genomic coordinates in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1). The data can be either copy-pasted (single SNP set analysis), or uploaded as separate files (multiple SNP sets analysis).
 
-Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d12f7d331135b)). Do not use IDs other than rsIDs:
+#### Note
+* Do not use special characters and extra commas/dots in the file names;
+* Make the file names distinct (no duplicated file names).
+
+Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d12f7d331135b)):
 
     rs2205960
     rs7068839
@@ -13,7 +17,10 @@ Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d1
     rs6479781
     rs10821949
 
-Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1), i.e., tab-separated chromosome, start and end coordinates, and, optionally, name, score and strand columns (see [full example](https://gist.github.com/mdozmorov/5f96c3b425acd1097c5b)). Ensure end coordinates equal to start coordinates + 1. Do not include header or comment lines:
+#### Note
+* Do not use IDs other than rsIDs.
+
+Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1), i.e., tab-separated chromosome, start and end coordinates, and, optionally, name, score and strand columns (see [full example](https://gist.github.com/mdozmorov/5f96c3b425acd1097c5b)):
 
     chr1	173191474	173191475	rs2205960
     chr10	50110014	50110015	rs7068839
@@ -26,8 +33,7 @@ Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#f
     chr10	63805734	63805735	rs6479781
     chr10	63811677	63811678	rs10821949
 
-### Note!
-* Sorting is not required.
-* Do not use special characters and extra commas/dots in file names.
-* Make file names distinct (no duplicated file names).
-* Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz'.
+#### Note
+* Ensure end coordinates equal to start coordinates + 1;
+* Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz';
+* Do not include header or comment lines.
