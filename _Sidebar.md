@@ -1,6 +1,7 @@
 **[[Welcome]]**
 * [[Quick start]]
 * [[Input data format]]
+* [[Background selection]]
 * [[FAQ]]
 
 **[[Database structure]]**
