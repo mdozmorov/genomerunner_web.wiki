@@ -1,4 +1,4 @@
-GenomeRunner accepts SNPs data either as a list of rsIDs, or genomic coordinates in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1). Sorting is not required. Do not use special characters and extra commas/dots in file names.
+GenomeRunner accepts SNPs data either as a list of rsIDs, or genomic coordinates in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1). 
 
 Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d12f7d331135b)). Do not use IDs other than rsIDs:
 
@@ -26,3 +26,8 @@ Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#f
     chr10	63805734	63805735	rs6479781
     chr10	63811677	63811678	rs10821949
 
+### Note!
+* Sorting is not required.
+* Do not use special characters and extra commas/dots in file names.
+* Make file names distinct (no duplicated file names).
+* Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz'.
