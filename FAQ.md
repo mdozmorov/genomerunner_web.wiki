@@ -44,6 +44,6 @@ You can, but it will likely clog the server, crash other runs and, if finished, 
 ### Why did you hide the annotation analysis checkbox in the 'Advanced settings'? IMHO, it's the most useful analysis
 There are tons of other SNP annotation tools, from [RegulomeDB](http://www.regulomedb.org/) to [Annovar](http://annovar.openbioinformatics.org/en/latest/). Therefore, we do not emphasize this analysis, and encourage the users to explore the value of other analyses
 ### GenomeRunner is slow!
-Sorry, we don't have the [Titan](https://en.wikipedia.org/wiki/Titan_(supercomputer)) to run GenomeRunner. Please, split your run into smaller parts.
+Sorry, we don't have the [Titan](https://en.wikipedia.org/wiki/Titan_(supercomputer)) to run GenomeRunner. Please, split your run into smaller parts. If the results page grays out (Shiny server crashed), refresh it.
 ### There is a bug!
 Please, let know at mikhail dot dozmorov at gmail dot com.
