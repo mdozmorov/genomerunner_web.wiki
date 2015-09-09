@@ -36,6 +36,7 @@ Generally, one would do several runs selecting:
 - 'ENCODE/TFBS_cellspecific' category, or subcategories - to focus on cell type-specific transcription factor binding sites;
 - 'ENCODE or Roadmap/chromStates' - to understand general regulatory context enriched in the SNPs of interest. Different [ENCODE](https://github.com/mdozmorov/genomerunner_web/wiki/ENCODE-chromStates)/[Roadmap](https://github.com/mdozmorov/genomerunner_web/wiki/Roadmap-chromStates) subcategories provide slightly different chromatin states obtained using different methods - start with any;
 - 'ENCODE of Roadmap/Histone' - for advanced understanding of cell type-specific [histone modification marks](https://github.com/mdozmorov/genomerunner_web/wiki/Histone-marks)
+
 ### Can't I just select all data and start one big run?
 You can, but it will likely clog the server, crash other runs and, if finished, will make the interpretation unwieldy. Therefore, we recommend to run several runs using categories of regulatory features.
 
