@@ -3,6 +3,7 @@
 * [[Input data format]]
 * [[Background selection]]
 * [[FAQ]]
+* [[Citing GenomeRunner]]
 
 **[[Database structure]]**
 * [[ENCODE cell types]]
