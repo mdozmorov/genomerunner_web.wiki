@@ -1,7 +1,7 @@
 GenomeRunner accepts SNPs data either as a list of rsIDs, or genomic coordinates in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1). The data can be either copy-pasted (single SNP set analysis), or uploaded as separate files (multiple SNP sets analysis).
 
 #### Note
-* Do not use special characters and extra commas/dots in the file names;
+* Do not use spaces, special characters and extra commas/dots in the file names (use [sqzspaces.sh](https://gist.github.com/mdozmorov/a356ba3e64b6791f9b3b), [sqzsinglequotes.sh](https://gist.github.com/mdozmorov/6c5849dbd206786a9b6e) to rename files _en masse_);
 * Make the file names distinct (no duplicated file names).
 
 Example of rsIDs (see [full example](https://gist.github.com/mdozmorov/be06343d12f7d331135b)):
@@ -34,6 +34,6 @@ Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#f
     chr10	63811677	63811678	rs10821949
 
 #### Note
-* Ensure end coordinates equal to start coordinates + 1;
-* Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz';
+* Ensure end coordinates equal to start coordinates + 1 (use [sqzchromosomes.sh](https://gist.github.com/mdozmorov/7e29663bd2e603c53319) to amend);
+* Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz' (use [sqzchromosomes.sh](https://gist.github.com/mdozmorov/7e29663bd2e603c53319) to remove them);
 * Do not include header or comment lines.
