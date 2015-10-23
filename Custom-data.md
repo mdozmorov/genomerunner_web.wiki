@@ -13,3 +13,10 @@ We put several hg19 databases accessible through checkboxes on the front page. T
 | tfbsEncode                 | Transcription Factor ChIP-seq Clusters V3 (161 targets, 189 antibodies) from ENCODE, split by TFBS name | ... potentially disrupt a specific experimentally defined transcription factor binding site?  |
 | tfbsConserved              | HMR Conserved Transcription Factor Binding Sites, split by TFBS name                                    | ... potentially disrupt a specific computationally defined transcription factor binding site? |
 
+For both hg19 and mm9 databases we have:
+
+| Genome annotation category | Description             | Experimental question: Are the SNPs of interest... |
+|----------------------------|-------------------------|----------------------------------------------------|
+| CpG-xxx                    | [Model-based CpG islands](http://rafalab.jhsph.edu/CGI/) | … enriched in CpG sites?                           |
+
+Please, request any other genome annotation data you'd like to have
