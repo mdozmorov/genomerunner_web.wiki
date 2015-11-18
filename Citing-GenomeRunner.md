@@ -6,10 +6,11 @@ Please, cite the 2012 version of GenomeRunner, available at [Sourceforge](https:
 
 ### Papers that use GenomeRunner
 
+[Sawalha AH, Dozmorov MG. Epigenomic functional characterization of genetic susceptibility variants in systemic vasculitis. J Autoimmun. 2015 Oct 19.](http://www.ncbi.nlm.nih.gov/pubmed/26492816) PMID: 26492816 - characterization of the regulatory signatures of SNP sets associated with four vasculitis diseases.
+
 [Dozmorov MG. Polycomb repressive complex 2 epigenomic signature defines
 age-associated hypermethylation and gene expression changes. Epigenetics.
-2015;10(6):484-95. doi: 10.1080/15592294.2015.1040619. Epub 2015 Apr 16.](http://www.tandfonline.com/doi/abs/10.1080/15592294.2015.1040619), PubMed
-PMID: 25880792 - finding common Polycomb Repressive Complex II signature enriched in genomic regions hypermethylated with age, replicated by meta-analysis of multiple studies. In contrast, regions hypermethylated with age are enriched in enhancers. Reverse engineering of PRC2 signature identified potential age-associated genes.
+2015;10(6):484-95. doi: 10.1080/15592294.2015.1040619. Epub 2015 Apr 16.](http://www.tandfonline.com/doi/abs/10.1080/15592294.2015.1040619), PMID: 25880792 - finding common Polycomb Repressive Complex II signature enriched in genomic regions hypermethylated with age, replicated by meta-analysis of multiple studies. In contrast, regions hypermethylated with age are enriched in enhancers. Reverse engineering of PRC2 signature identified potential age-associated genes.
 
 [Dozmorov MG, Wren JD, Alarcón-Riquelme ME: Epigenomic elements enriched in the promoters of autoimmunity susceptibility genes. Epigenetics 2013, 9:1–10.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962538/), PMID: 24213554 - finding epigenomic signatures, or master keys, enriched in the promoters of disease-associated genes. Reverse engineering the promoters of other genes for the presence of the disease-associated epigenomic signatures to identify potentially novel disease-associated genes.
 
