@@ -1,6 +1,6 @@
-As genome research historically focuses on regions encoding for genes, one of the most pertinent questions is - "Are my SNPs enriched in genes? What class of genes?". Answering this question may help to better understand how SNPs may affect genomic information needed for a specific class of genes.
+As genome research historically focuses on regions encoding for genes, one of the most pertinent questions is - "Are my SNPs enriched in genes? What class of genes?". Answering this question may help to better understand how SNPs may affect genomic information encoding for a specific class of genes.
 
-[BioMart](http://www.ensembl.org/biomart/martview/) provides genomic coordinates of 29 classes of genes and transcripts, ranging from "protein coding" genes to more specific classes, e.g., "Mt-rRNA" (see [What do the different biotypes in Ensembl mean?](http://www.ensembl.org/Help/Faq?id=468)). Enrichment of SNPs in one or several classes of genes may suggest the regulatory burden of SNPs alters expression of genes from these classes.
+[BioMart](http://www.ensembl.org/biomart/martview/) provides genomic coordinates of 29 classes of genes and transcripts, ranging from "protein coding" genes to more specific classes, e.g., non-coding "snoRNA" (see [What do the different biotypes in Ensembl mean?](http://www.ensembl.org/Help/Faq?id=468)). Enrichment of SNPs in one or several classes may suggest the regulatory burden of SNPs alters expression of genes/transcripts from these classes.
 
 | Classes of gene          | Count |
 |--------------------------|-------|
