@@ -34,4 +34,6 @@ As genome research historically focuses on regions encoding for genes, one of th
 | TR_D_gene                | 3     |
 | Mt_rRNA                  | 2     |
 
+Extraction of genomic coordinates for class-specific genes was done with the help of [annotables](https://github.com/stephenturner/annotables) package, and the (grch37_to_bed.R)[https://github.com/mdozmorov/annotables/blob/master/R/grch37_to_BED.R] script.
+
 Note this analysis is different from simple annotation of each SNP by overlapping genes, for which there are multiple tools available, e.g., [Annovar](http://annovar.openbioinformatics.org/en/latest/).
