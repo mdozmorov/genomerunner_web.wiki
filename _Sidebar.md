@@ -13,4 +13,5 @@
 * [[Histone marks]]
 * [[Cistrome data]]
 * [[FANTOM data]]
+* [[Genes]]
 * [[Custom data]]
