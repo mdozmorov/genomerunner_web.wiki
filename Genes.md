@@ -1,38 +1,49 @@
 As genome research historically focuses on regions encoding for genes, one of the most pertinent questions is - "Are my SNPs enriched in genes? What class of genes?". Answering this question may help to better understand how SNPs may affect genomic information encoding for a specific class of genes.
 
-[BioMart](http://www.ensembl.org/biomart/martview/) provides genomic coordinates of 29 classes of genes and transcripts, ranging from "protein coding" genes to more specific classes, e.g., non-coding "snoRNA" (see [What do the different biotypes in Ensembl mean?](http://www.ensembl.org/Help/Faq?id=468)). Enrichment of SNPs in one or several classes may suggest the regulatory burden of SNPs alters expression of genes/transcripts from these classes.
+[BioMart](http://www.ensembl.org/biomart/martview/) provides genomic coordinates of 29 classes of genes and transcripts (Source: [What do the different biotypes in Ensembl mean?](http://www.ensembl.org/Help/Faq?id=468)). Enrichment of SNPs in one or several classes may suggest the regulatory burden of SNPs alters expression of genes/transcripts from these classes.
 
-| Classes of gene          | Count |
-|--------------------------|-------|
-| protein_coding           | 22191 |
-| pseudogene               | 14027 |
-| lincRNA                  | 7273  |
-| antisense                | 5342  |
-| miRNA                    | 3162  |
-| misc_RNA                 | 2033  |
-| snRNA                    | 1983  |
-| snoRNA                   | 1494  |
-| rRNA                     | 766   |
-| sense_intronic           | 753   |
-| processed_transcript     | 585   |
-| sense_overlapping        | 202   |
-| IG_V_pseudogene          | 187   |
-| IG_V_gene                | 138   |
-| TR_V_gene                | 97    |
-| TR_J_gene                | 74    |
-| polymorphic_pseudogene   | 45    |
-| IG_D_gene                | 37    |
-| TR_V_pseudogene          | 27    |
-| Mt_tRNA                  | 22    |
-| 3prime_overlapping_ncrna | 21    |
-| IG_J_gene                | 18    |
-| IG_C_gene                | 16    |
-| IG_C_pseudogene          | 9     |
-| TR_C_gene                | 5     |
-| TR_J_pseudogene          | 4     |
-| IG_J_pseudogene          | 3     |
-| TR_D_gene                | 3     |
-| Mt_rRNA                  | 2     |
+| Category of genes | Classes of genes         | Count | Description                                                                                                                                                                                                 |
+|-------------------|--------------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| long noncoding    | 3prime_overlapping_ncrna | 21    | Has transcripts where ditag and/or published experimental data strongly supports the existence of long (>200bp) non-coding transcripts that overlap the 3'UTR of a protein-coding locus on the same strand. |
+| long noncoding    | antisense                | 5342  | Has transcripts that overlap the genomic span (i.e. exon or introns) of a protein-coding locus on the opposite strand.                                                                                      |
+| long noncoding    | lincRNA                  | 7273  | Has transcripts that are long intergenic non-coding RNA locus with a length >200bp. Requires lack of coding potential and may not be conserved between species.                                             |
+| long noncoding    | processed_transcript     | 585   | Doesn't contain an ORF                                                                                                                                                                                      |
+| long noncoding    | sense_intronic           | 753   | Has a long non-coding transcript in introns of a coding gene that does not overlap any exons.                                                                                                               |
+| long noncoding    | sense_overlapping        | 202   | Has a long non-coding transcript that contains a coding gene in its intron on the same strand.                                                                                                              |
+| long noncoding    | all_long_noncoding       | 14176 | All long noncoding combined                                                                                                                                                                                 |
+|                   |                          |       |                                                                                                                                                                                                             |
+| protein coding    | IG_C_gene                | 16    | Immunoglobulin gene.                                                                                                                                                                                        |
+| protein coding    | IG_D_gene                | 37    | Immunoglobulin gene.                                                                                                                                                                                        |
+| protein coding    | IG_J_gene                | 18    | Immunoglobulin gene.                                                                                                                                                                                        |
+| protein coding    | IG_V_gene                | 138   | Immunoglobulin gene.                                                                                                                                                                                        |
+| protein coding    | IG_all_gene              | 209   | All immunoglobulin genes combined                                                                                                                                                                           |
+| protein coding    | polymorphic_pseudogene   | 45    | Pseudogene owing to a SNP/DIP but in other individuals/haplotypes/strains the gene is translated.                                                                                                           |
+| protein coding    | protein_coding           | 22191 | Contains an open reading frame (ORF)                                                                                                                                                                        |
+| protein coding    | TR_C_gene                | 5     | T cell receptor gene.                                                                                                                                                                                       |
+| protein coding    | TR_D_gene                | 3     | T cell receptor gene.                                                                                                                                                                                       |
+| protein coding    | TR_J_gene                | 74    | T cell receptor gene.                                                                                                                                                                                       |
+| protein coding    | TR_V_gene                | 97    | T cell receptor gene.                                                                                                                                                                                       |
+| protein coding    | TR_all_gene              | 179   | All T cell receptor genes combined                                                                                                                                                                          |
+| protein coding    | all_protein_coding       | 22624 | All protein coding combined                                                                                                                                                                                 |
+|                   |                          |       |                                                                                                                                                                                                             |
+| pseudogene        | IG_C_pseudogene          | 9     | Inactivated immunoglobulin gene.                                                                                                                                                                            |
+| pseudogene        | IG_J_pseudogene          | 3     | Inactivated immunoglobulin gene.                                                                                                                                                                            |
+| pseudogene        | IG_V_pseudogene          | 187   | Inactivated immunoglobulin gene.                                                                                                                                                                            |
+| pseudogene        | IG_all_pseudogene        | 199   | All inactivated immunoglobulin genes combined                                                                                                                                                               |
+| pseudogene        | pseudogene               | 14027 | Similar to known proteins but contain a frameshift and/or stop codon(s) which disrupts the ORF.                                                                                                             |
+| pseudogene        | TR_J_pseudogene          | 4     | Inactivated T cell receptor gene.                                                                                                                                                                           |
+| pseudogene        | TR_V_pseudogene          | 27    | Inactivated T cell receptor gene.                                                                                                                                                                           |
+| pseudogene        | TR_all_pseudogene        | 31    | All inactivated T cell receptor genes combined                                                                                                                                                              |
+| pseudogene        | all_pseudogene           | 14257 | All pseudogenes combined                                                                                                                                                                                    |
+|                   |                          |       |                                                                                                                                                                                                             |
+| short noncoding   | miRNA                    | 3162  | microRNA                                                                                                                                                                                                    |
+| short noncoding   | misc_RNA                 | 2033  | Miscellanous short noncoding RNAs                                                                                                                                                                           |
+| short noncoding   | Mt_rRNA                  | 2     | Mitochondrial ribosomal RNA                                                                                                                                                                                 |
+| short noncoding   | Mt_tRNA                  | 22    | Mitochondrial transfer RNA                                                                                                                                                                                  |
+| short noncoding   | rRNA                     | 766   | ribsosomal RNA                                                                                                                                                                                              |
+| short noncoding   | snoRNA                   | 1494  | small nucleolar RNA                                                                                                                                                                                         |
+| short noncoding   | snRNA                    | 1983  | small nuclear RNA                                                                                                                                                                                           |
+| short noncoding   | all_short_noncoding      | 9462  | All short noncoding combined                                                                                                                                                                                |
 
 Extraction of genomic coordinates for class-specific genes was done with the help of [annotables](https://github.com/stephenturner/annotables) package, and the (grch37_to_bed.R)[https://github.com/mdozmorov/annotables/blob/master/R/grch37_to_BED.R] script.
 
