@@ -1,5 +1,20 @@
 Individual histone marks can be looked up using [Google](https://www.google.com/), [PubMed](http://www.ncbi.nlm.nih.gov/pubmed), and [HIstome: The Histone Infobase](http://www.iiserpune.ac.in/~coee/histome/searchgoog.php)
 
+### Basic histone marks, [Source](http://www.sciencedirect.com/science/article/pii/S0092867413011483#tbl3)
+
+| Functional Annotation             | Histone Marks    | References                                                                    |
+|-----------------------------------|------------------|-------------------------------------------------------------------------------|
+| Promoters                         | H3K4me3          | Bernstein et al., 2005, Kim et al., 2005 and Pokholok et al., 2005            |
+| Bivalent/Poised Promoter          | H3K4me3/H3K27me3 | Bernstein et al., 2006                                                        |
+| Transcribed Gene Body             | H3K36me3         | Barski et al., 2007                                                           |
+| Enhancer (both active and poised) | H3K4me1          | Heintzman et al., 2007                                                        |
+| Poised Developmental Enhancer     | H3K4me1/H3K27me3 | Creyghton et al., 2010 and Rada-Iglesias et al., 2011                         |
+| Active Enhancer                   | H3K4me1/H3K27ac  | Creyghton et al., 2010, Heintzman et al., 2009 and Rada-Iglesias et al., 2011 |
+| Polycomb Repressed Regions        | H3K27me3         | Bernstein et al., 2006 and Lee et al., 2006                                   |
+| Heterochromatin                   | H3K9me3          | Mikkelsen et al., 2007                                                        |
+
+### Detailed description
+
 | factor    | factor_desc                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | H2AK5ac   | The DSB-induced acetylation of H2AX lysine 5 is required for further ubiquitination and occurs independently of the phosphorylation of H2AX. K5 acetylation-dependent ubiquitination of H2A.X by the TIP60-UBC13 complex causes its release from damaged chroma                                                                                                                                                                                                 |
