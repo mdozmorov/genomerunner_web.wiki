@@ -1,5 +1,6 @@
 **[[Welcome]]**
 * [[Quick start]]
+* [[News]]
 * [[Input data format]]
 * [[Background selection]]
 * [[FAQ]]
