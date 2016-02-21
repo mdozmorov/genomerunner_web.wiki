@@ -4,6 +4,7 @@
 * [[Input data format]]
 * [[Background selection]]
 * [[Custom epigenomic data]]
+* [[Statistical tests]]
 * [[FAQ]]
 * [[Citing GenomeRunner]]
 
