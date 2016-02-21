@@ -1,0 +1,5 @@
+Although we provide the hierarchically structured database of the regulatory/epigenomic datasets from the ENCODE, Roadmap Epigenomics and other projects, it may be desirable to provide custom genome annotation data to be used for the enrichment analysis. 
+
+Files with custom regulatory/epigenomic data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#format1) can be uploaded in the "Advanced features" section, "Upload custom regulatory/epigenomic datasets" sub-section. See the "[[Input data format]]" page for more details about data format and file name conventions.
+
+To get examples of custom regulatory/epigenomic datasets, explore [https://github.com/mdozmorov/gwas2bed/tree/master/trynka-raychaudhuri](https://github.com/mdozmorov/gwas2bed/tree/master/trynka-raychaudhuri) git repository. See BED file example [H3K4me3_CD34_Cultured_Cells.bed](https://github.com/mdozmorov/gwas2bed/blob/master/trynka-raychaudhuri/H3K4me3_CD34_Cultured_Cells.bed).
