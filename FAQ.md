@@ -40,6 +40,13 @@ Generally, one would do several runs selecting:
 ### Can't I just select all data and start one big run?
 You can, but it will likely clog the server, crash other runs and, if finished, will make the interpretation unwieldy. Therefore, we recommend to run several runs using categories of regulatory features.
 
+## Statistics
+### Why do you provide several enrichment tests?
+The Chi-square and the binomial tests have different assumptions behind them. The Monte Carlo simulations provide means to estimate empirical p-value, at the high computational cost
+
+### What number of Monte Carlo simulations should I use?
+The number of Monte Carlo simulations dictates the p-value precision you can get. 100 Monte Carlo simulations will calculate p-value 0.01 or larger. 1000 simulations will calculate p-value up to 0.001, etc. Yes, you can select 10000 simulations, and get p-values up to 0.0001, but this will result in a very long run, preventing others to run GenomeRunner. Use Monte Carlo with caution and respect to others.
+
 ## Misc
 ### Why did you hide the annotation analysis checkbox in the 'Advanced settings'? IMHO, it's the most useful analysis
 There are tons of other SNP annotation tools, from [RegulomeDB](http://www.regulomedb.org/) to [Annovar](http://annovar.openbioinformatics.org/en/latest/). Therefore, we do not emphasize this analysis, and encourage the users to explore other tools for annotation analyses
