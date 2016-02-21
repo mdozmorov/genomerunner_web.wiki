@@ -37,3 +37,5 @@ Example of data in [BED format](https://www.genome.ucsc.edu/FAQ/FAQformat.html#f
 * Ensure end coordinates equal to start coordinates + 1 (use [sqzchromosomes.sh](https://gist.github.com/mdozmorov/7e29663bd2e603c53319) to amend);
 * Avoid non-standard chromosome names, i.e., 'chr6_xyz_hapX', 'chr1_gl000xyz_random', 'chrUn_gl000xyz' (use [sqzchromosomes.sh](https://gist.github.com/mdozmorov/7e29663bd2e603c53319) to remove them);
 * Do not include header or comment lines.
+
+To get more individual disease- or trait-specific sets of SNPs, explore [https://github.com/mdozmorov/gwas2bed](https://github.com/mdozmorov/gwas2bed) git repository. See BED file example [systemic_lupus_erythematosus.bed](https://github.com/mdozmorov/gwas2bed/blob/master/gwasCatalog/bed/more15/systemic_lupus_erythematosus.bed).
