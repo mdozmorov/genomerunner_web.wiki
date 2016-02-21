@@ -3,6 +3,7 @@
 * [[News]]
 * [[Input data format]]
 * [[Background selection]]
+* [[Custom epigenomic data]]
 * [[FAQ]]
 * [[Citing GenomeRunner]]
 
