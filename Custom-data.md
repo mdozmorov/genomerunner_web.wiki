@@ -12,11 +12,14 @@ We put several hg19 databases accessible through checkboxes on the front page. T
 | ncRNAs                     | C/D and H/ACA Box snoRNAs, scaRNAs, and microRNAs from snoRNABase and miRBase, split by ncRNA type      | ... associated with a class of non-coding elements?                                           |
 | tfbsEncode                 | Transcription Factor ChIP-seq Clusters V3 (161 targets, 189 antibodies) from ENCODE, split by TFBS name | ... potentially disrupt a specific experimentally defined transcription factor binding site?  |
 | tfbsConserved              | HMR Conserved Transcription Factor Binding Sites, split by TFBS name                                    | ... potentially disrupt a specific computationally defined transcription factor binding site? |
+| VMRs                       | Variably Methylated Regions (VMRs) and CpG sites (CpGs) [ref](https://www.ncbi.nlm.nih.gov/pubmed/26888867) | ... potentially alter regions/CpGs variably methylated across normal tissues, hence, affecting cell/tissue identity? |
 
 For both hg19 and mm9 databases we have:
 
 | Genome annotation category | Description             | Experimental question: Are the SNPs of interest... |
 |----------------------------|-------------------------|----------------------------------------------------|
 | CpG-xxx                    | [Model-based CpG islands](http://rafalab.jhsph.edu/CGI/) | … enriched in CpG sites?                           |
+| GERP-xxx                   | [Genomic Evolutionary Rate Profiling elements](http://mendel.stanford.edu/SidowLab/downloads/gerp/) | ... enriched in evolutionary constrained regions? |
+
 
 Please, request any other genome annotation data you'd like to have
