@@ -1,4 +1,4 @@
-Besides volumes of regulatory/epigenomic data, there are many other datasets that may be useful to test specific biological questions. Such datasets may not fit within the systematic schema of GenomeRunner, and are handled separately. 
+Besides volumes of regulatory/epigenomic data, there are many other datasets that may be useful to test specific biological questions. Such datasets may not fit within the systematic schema of GenomeRunner, and are handled separately (see [Makefile](https://github.com/mdozmorov/genome_runner/blob/shiny/db/Makefile))
 
 We put several databases accessible through the checkboxes on the front page. Their description, and potential use, is shown in the table.
 
