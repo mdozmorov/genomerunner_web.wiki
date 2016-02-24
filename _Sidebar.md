@@ -15,7 +15,7 @@
 * [[Cistrome data]]
 * [[FANTOM data]]
 * [[Genes]]
-* [[Custom data]]
+* [[Custom (checkbox selected) data]]
 
 **[[[Advanced] User provided data]]**
 
