@@ -1,14 +1,12 @@
 **[[Welcome]]**
 * [[Quick start]]
 * [[News]]
-* [[Input data format]]
-* [[Background selection]]
-* [[[Advanced] User provided data]]
-* [[[Advanced] Statistical tests]]
-* [[FAQ]]
-* [[Citing GenomeRunner]]
 
-**[[Database structure]]**
+**[[[Step 1] Input data format]]**
+
+**[[[Step 2] Background selection]]**
+
+**[[[Step 3] Database structure]]**
 * [[ENCODE cell types]]
 * [[ENCODE chromStates]]
 * [[Roadmap cell types]]
@@ -18,3 +16,11 @@
 * [[FANTOM data]]
 * [[Genes]]
 * [[Custom data]]
+
+**[[[Advanced] User provided data]]**
+
+**[[[Advanced] Statistical tests]]**
+
+* [[FAQ]]
+* [[Citing GenomeRunner]]
+
