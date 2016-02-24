@@ -3,8 +3,8 @@
 * [[News]]
 * [[Input data format]]
 * [[Background selection]]
-* [[Custom epigenomic data]]
-* [[Statistical tests]]
+* [[[Advanced] User provided data]]
+* [[[Advanced] Statistical tests]]
 * [[FAQ]]
 * [[Citing GenomeRunner]]
 
