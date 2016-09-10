@@ -1,8 +1,8 @@
-The web version of GenomeRunner is currently in press.
+The web version of GenomeRunner has been published.
 
 Dozmorov MG, Cara LR, Giles CB, Wren JD. [GenomeRunner web server: Regulatory similarity and differences define the functional impact of SNP sets.](http://bioinformatics.oxfordjournals.org/content/early/2016/04/01/bioinformatics.btw169.abstract) _Bioinformatics_ 2016.
 
-Please, cite the 2012 version of GenomeRunner, available at [Sourceforge](https://sourceforge.net/projects/genomerunner/).
+The older, 2012 version of GenomeRunner, available at [Sourceforge](https://sourceforge.net/projects/genomerunner/), can be cited with:
 
 Dozmorov MG, Cara LR, Giles CB, Wren JD: [GenomeRunner: automating genome exploration.](http://bioinformatics.oxfordjournals.org/content/28/3/419.long) _Bioinformatics 2012_, PMID:22155868, [BibTex entry](https://gist.github.com/mdozmorov/20bae1e2b8d6fc12a19d)
 
