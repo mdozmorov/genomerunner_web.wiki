@@ -27,3 +27,7 @@ McClay JL, Shabalin AA, Dozmorov MG, Adkins DE, Kumar G, Nerella S, Clark SL, Be
 Dozmorov MG. [Polycomb repressive complex 2 epigenomic signature defines
 age-associated hypermethylation and gene expression changes.](http://www.tandfonline.com/doi/abs/10.1080/15592294.2015.1040619) _Epigenetics_
 2015, PMID: 25880792 - finding common Polycomb Repressive Complex II signature enriched in genomic regions hypermethylated with age, replicated by meta-analysis of multiple studies. In contrast, regions hypermethylated with age are enriched in enhancers. Reverse engineering of PRC2 signature identified potential age-associated genes.
+
+P Ponomarenko, D Rasskazov, V Suslov et. al. [Candidate SNP Markers of Chronopathologies Are Predicted by a Significant Change in the Affinity of TATA-Binding Protein for Human Gene Promoters](https://www.hindawi.com/journals/bmri/2016/8642703/) _BioMed Research_ 2016 - note on epigenomic similarity and differences among SNP sets
+
+Kushwaha G, Dozmorov M, Wren JD, Qiu J, Shi H, Xu D. [Hypomethylation coordinates antagonistically with hypermethylation in cancer development: a case study of leukemia.](http://humgenomics.biomedcentral.com/articles/10.1186/s40246-016-0071-5) _Hum Genomics._ 2016 Jul 25. PMID: 27461342 - epigenomic enrichment analysis of regions hyper- and hypomethylated in leukemia
