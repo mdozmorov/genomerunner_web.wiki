@@ -22,5 +22,6 @@
 **[[[Advanced] Statistical tests]]**
 
 * [[FAQ]]
+* [[Similar tools]]
 * [[Citing GenomeRunner]]
 
