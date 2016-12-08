@@ -1,5 +1,11 @@
 Individual histone marks can be looked up using [Google](https://www.google.com/), [PubMed](http://www.ncbi.nlm.nih.gov/pubmed), and [HIstome: The Histone Infobase](http://www.iiserpune.ac.in/~coee/histome/searchgoog.php)
 
+Good reviews or histone modifications:
+
+- Zhou, Vicky W., Alon Goren, and Bradley E. Bernstein. “Charting Histone Modifications and the Functional Organization of Mammalian Genomes.” Nature Reviews. Genetics 12, no. 1 (January 2011): 7–18. [doi:10.1038/nrg2905](http://www.nature.com/nrg/journal/v12/n1/full/nrg2905.html). [https://www.ncbi.nlm.nih.gov/pubmed/21116306](https://www.ncbi.nlm.nih.gov/pubmed/21116306)
+- Barski, Artem, Suresh Cuddapah, Kairong Cui, Tae-Young Roh, Dustin E. Schones, Zhibin Wang, Gang Wei, Iouri Chepelev, and Keji Zhao. “High-Resolution Profiling of Histone Methylations in the Human Genome.” Cell 129, no. 4 (May 18, 2007): 823–37. [doi:10.1016/j.cell.2007.05.009](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9). [https://www.ncbi.nlm.nih.gov/pubmed/17512414](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9)
+
+
 ### Basic histone marks, [Source](http://www.sciencedirect.com/science/article/pii/S0092867413011483#tbl3)
 
 | Functional Annotation             | Histone Marks    | References                                                                    |
