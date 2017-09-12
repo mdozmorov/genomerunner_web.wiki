@@ -1,4 +1,4 @@
-Individual histone marks can be looked up using [Google](https://www.google.com/), [PubMed](http://www.ncbi.nlm.nih.gov/pubmed), and [HIstome: The Histone Infobase](http://www.iiserpune.ac.in/~coee/histome/searchgoog.php)
+Individual histone marks can be looked up using [Google](https://www.google.com/), [PubMed](http://www.ncbi.nlm.nih.gov/pubmed), and [HIstome: The Histone Infobase](http://www.actrec.gov.in/histome/)
 
 Good reviews or histone modifications:
 
