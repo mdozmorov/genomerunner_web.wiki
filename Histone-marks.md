@@ -4,6 +4,7 @@ Good reviews or histone modifications:
 
 - Zhou, Vicky W., Alon Goren, and Bradley E. Bernstein. “Charting Histone Modifications and the Functional Organization of Mammalian Genomes.” Nature Reviews. Genetics 12, no. 1 (January 2011): 7–18. [doi:10.1038/nrg2905](http://www.nature.com/nrg/journal/v12/n1/full/nrg2905.html). [https://www.ncbi.nlm.nih.gov/pubmed/21116306](https://www.ncbi.nlm.nih.gov/pubmed/21116306)
 - Barski, Artem, Suresh Cuddapah, Kairong Cui, Tae-Young Roh, Dustin E. Schones, Zhibin Wang, Gang Wei, Iouri Chepelev, and Keji Zhao. “High-Resolution Profiling of Histone Methylations in the Human Genome.” Cell 129, no. 4 (May 18, 2007): 823–37. [doi:10.1016/j.cell.2007.05.009](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9). [https://www.ncbi.nlm.nih.gov/pubmed/17512414](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9)
+- Hoffman, Michael M., Jason Ernst, Steven P. Wilder, Anshul Kundaje, Robert S. Harris, Max Libbrecht, Belinda Giardine, et al. “Integrative Annotation of Chromatin Elements from ENCODE Data.” Nucleic Acids Research 41, no. 2 (January 2013): 827–41. https://doi.org/10.1093/nar/gks1284. [https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gks1284](https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gks1284) - Chromatin states called by both ChromHMM and Segway. 25 states, description of each.
 
 
 ### Basic histone marks
