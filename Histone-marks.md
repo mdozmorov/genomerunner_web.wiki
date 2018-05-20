@@ -8,7 +8,7 @@ Good reviews or histone modifications:
 
 ### Spatial distribution of histone marks
 
-![](https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=873728&s=17&r=3&c=3)
+![](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699568/bin/nihms117343f2.jpg)
 
 ### Basic histone marks
 
