@@ -10,6 +10,8 @@ Good reviews or histone modifications:
 
 ![](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699568/bin/nihms117343f2.jpg)
 
+From Wang, Zhibin, Dustin E. Schones, and Keji Zhao. “Characterization of Human Epigenomes.” Current Opinion in Genetics & Development 19, no. 2 (April 2009): 127–34. https://doi.org/10.1016/j.gde.2009.02.001. - Concise description of main histone marks, their roles in transcription, and the corresponding studies. Figure 2 - schematic distribution of histone marks with respect to genes-TSSs.
+
 ### Basic histone marks
 
 | Histone Marks    | Functional Annotation                        | References                                                                                                                           |
