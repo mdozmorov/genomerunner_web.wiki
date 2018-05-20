@@ -6,6 +6,9 @@ Good reviews or histone modifications:
 - Barski, Artem, Suresh Cuddapah, Kairong Cui, Tae-Young Roh, Dustin E. Schones, Zhibin Wang, Gang Wei, Iouri Chepelev, and Keji Zhao. “High-Resolution Profiling of Histone Methylations in the Human Genome.” Cell 129, no. 4 (May 18, 2007): 823–37. [doi:10.1016/j.cell.2007.05.009](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9). [https://www.ncbi.nlm.nih.gov/pubmed/17512414](http://www.cell.com/cell/abstract/S0092-8674(07)00600-9)
 - Hoffman, Michael M., Jason Ernst, Steven P. Wilder, Anshul Kundaje, Robert S. Harris, Max Libbrecht, Belinda Giardine, et al. “Integrative Annotation of Chromatin Elements from ENCODE Data.” Nucleic Acids Research 41, no. 2 (January 2013): 827–41. https://doi.org/10.1093/nar/gks1284. [https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gks1284](https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gks1284) - Chromatin states called by both ChromHMM and Segway. 25 states, description of each.
 
+### Spatial distribution of histone marks
+
+![](https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=873728&s=17&r=3&c=3)
 
 ### Basic histone marks
 
